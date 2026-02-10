@@ -1,0 +1,2 @@
+Looking for a Data Scientist with experience in Python, Machine Learning, NLP, and data visualization. 
+Familiarity with Pandas, NumPy, and SQL is required.
